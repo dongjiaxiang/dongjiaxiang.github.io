@@ -14,6 +14,10 @@ en:
   dark: Dark mode
   theme_hint: Toggle theme until the next 06:00 or 18:00 Beijing time
   top: Back to top
+  traffic: Site traffic
+  traffic_hint: Site traffic across both languages. Visitor counts are estimated per browser by Vercount.
+  views: Page views
+  visitors: Visitors
   scholar: Google Scholar
   search: Search papers
   search_hint: Search titles, authors and venues
@@ -45,6 +49,10 @@ zh:
   dark: 深色模式
   theme_hint: 手动切换主题，至北京时间早上 6 点或晚上 6 点恢复自动切换
   top: 返回顶部
+  traffic: 访问统计
+  traffic_hint: 访问统计包含中英文页面，访客数由 Vercount 按浏览器估算。
+  views: 总浏览量
+  visitors: 总访客数
   scholar: Google Scholar
   search: 搜索论文
   search_hint: 搜索论文标题、作者、会议或期刊
