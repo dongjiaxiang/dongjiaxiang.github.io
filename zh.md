@@ -15,22 +15,9 @@ permalink: /zh/
 
 <section id="experience" class="background" aria-labelledby="experience-title">
   <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>教育与工作经历</h2>
-  <table class="research">
-    <thead>
-      <tr><th scope="col">时间</th><th scope="col">研究方向</th></tr>
-    </thead>
-    <tbody>
-      <tr>
-        <th scope="row">目前</th>
-        <td><strong>基于世界模型的物理模拟</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a></td>
-      </tr>
-      <tr>
-        <th scope="row">博士毕业后</th>
-        <td><strong>大语言模型预训练算法</strong><br>百度<a href="https://ernie.baidu.com/">文心预训练团队</a></td>
-      </tr>
-    </tbody>
-  </table>
   <ol class="timeline">
+    <li><span>目前</span><div><strong>基于世界模型的物理模拟</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a></div></li>
+    <li><span>博士毕业后</span><div><strong>大语言模型预训练算法</strong><br>百度<a href="https://ernie.baidu.com/">文心预训练团队</a></div></li>
     <li><span>2020 – 2025</span><div><strong>软件工程博士</strong><br><a href="https://www.tsinghua.edu.cn/">清华大学</a><a href="https://www.thss.tsinghua.edu.cn/">软件学院</a><br>研究序列建模与预训练方法</div></li>
     <li><span>2019 – 2020</span><div><strong>研究助理</strong><br><a href="https://www.thss.tsinghua.edu.cn/info/1033/1106.htm">大数据系统软件国家工程研究中心</a></div></li>
     <li><span>2018 – 2019</span><div><strong>搜索可靠性工程师</strong><br><a href="https://www.baidu.com/">百度在线网络技术（北京）有限公司</a></div></li>
