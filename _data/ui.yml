@@ -15,10 +15,9 @@ en:
   theme_hint: Toggle theme until the next 06:00 or 18:00 Beijing time
   top: Back to top
   traffic: Site traffic
-  traffic_hint: Site traffic across both languages. Visitor counts are estimated per browser by Vercount.
+  traffic_hint: Site traffic includes the starting values shown. Vercount estimates new visitors per browser across both languages.
   views: Page views
-  views_start: Starts at
-  visitor_unit: Per browser
+  counter_start: Starts at
   visitors: Visitors
   scholar: Google Scholar
   search: Search papers
@@ -52,10 +51,9 @@ zh:
   theme_hint: 手动切换主题，至北京时间早上 6 点或晚上 6 点恢复自动切换
   top: 返回顶部
   traffic: 访问统计
-  traffic_hint: 访问统计包含中英文页面，访客数由 Vercount 按浏览器估算。
+  traffic_hint: 访问统计包含标注的起始值。中英文页面共用统计，新增访客数由 Vercount 按浏览器估算。
   views: 总浏览量
-  views_start: 起始值
-  visitor_unit: 按浏览器估算
+  counter_start: 起始值
   visitors: 总访客数
   scholar: Google Scholar
   search: 搜索论文

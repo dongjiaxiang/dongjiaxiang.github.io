@@ -256,13 +256,13 @@ async function showTraffic() {
     };
     placePanel();
     desktop.addEventListener('change', placePanel);
-    const displayCount = (el, count) => {
+    // Baselines are labeled display offsets. Vercount receives only actual visits.
+    const displayCount = (el, measured) => {
+      const count = measured + Number(el.dataset.start || 0);
       el.textContent = count.toLocaleString(root.lang, count >= 1000000 ? { notation: 'compact' } : {});
       el.title = count.toLocaleString(root.lang);
     };
-    // The starting value affects only the displayed page views, never Vercount's records.
-    const views = panel.querySelector('#views');
-    displayCount(views, data.site_pv + Number(views.dataset.start || 0));
+    displayCount(panel.querySelector('#views'), data.site_pv);
     displayCount(panel.querySelector('#visitors'), data.site_uv);
     panel.hidden = false;
   } catch {

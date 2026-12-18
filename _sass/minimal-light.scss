@@ -101,7 +101,7 @@ h1 { margin: 20px 0 4px; font-size: 32px; }
 .bio h2 { margin-bottom: 14px; }
 .bio p + p { margin-top: 10px; }
 .bio a { display: inline-block; }
-.bio a:hover, .timeline a:hover, footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bio a:hover, .research a:hover, .timeline a:hover, footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .background, #publications { border-top: 1px solid var(--line); padding: 34px 0 42px; }
 .background h2 { margin-bottom: 26px; }
 .background h3 { font-size: 17px; margin-bottom: 12px; }
@@ -110,7 +110,24 @@ h1 { margin: 20px 0 4px; font-size: 32px; }
 .timeline li div { padding: 0 0 24px 30px; border-left: 1px solid var(--border); position: relative; }
 .timeline li:last-child div { padding-bottom: 0; }
 .timeline li div::before { content: ''; position: absolute; left: -5px; top: 8px; height: 9px; width: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--paper); }
-.timeline strong { font-size: 17px; }
+.research strong, .timeline strong { font-size: 17px; }
+.research {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-bottom: 26px;
+  text-align: left;
+}
+.research th, .research td {
+  padding: 14px 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+  text-align: inherit;
+}
+.research th:first-child { width: 21%; }
+.research th + th, .research td { padding-left: 30px; }
+.research thead th { padding-block: 0 9px; color: var(--accent); font-size: 14px; font-weight: 600; }
+.research tbody th { color: var(--muted); font: 14px/1.9 var(--mono); }
 .records li { padding: 9px 0; }
 footer { border-top: 1px solid var(--line); padding: 26px 0; justify-content: space-between; font-size: 14px; color: var(--muted); }
 footer a { gap: 6px; }
@@ -137,6 +154,7 @@ html:lang(zh) {
   h1 { font-size: 28px; }
   h2 { font-size: 25px; }
   .background li { grid-template-columns: 130px 1fr; }
+  .research th:first-child { width: 130px; }
 }
 @media (max-height: 730px) {
   .profile { position: static; }
@@ -182,6 +200,10 @@ html:lang(zh) {
   .bio { font-size: 15.5px; padding-top: 18px; }
   .background, #publications { padding: 26px 0; }
   .background li { grid-template-columns: 1fr; gap: 3px; }
+  .research th:first-child { width: 29%; }
+  .research th + th, .research td { padding-left: 12px; }
+  .research tbody th { font-size: 13px; }
+  .research { margin-bottom: 20px; }
   .timeline li div { padding: 0; border: 0; }
   .timeline li { padding-bottom: 20px; }
   .timeline li:last-child { padding-bottom: 0; }

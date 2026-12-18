@@ -14,9 +14,22 @@ lang: en
 
 <section id="experience" class="background" aria-labelledby="experience-title">
   <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>Education &amp; Experience</h2>
+  <table class="research">
+    <thead>
+      <tr><th scope="col">Period</th><th scope="col">Research focus</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Current</th>
+        <td><strong>{{ site.research_focus }}</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a></td>
+      </tr>
+      <tr>
+        <th scope="row">After my Ph.D.</th>
+        <td><strong>Pretraining Algorithms for Large Language Models</strong><br><a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, Baidu</td>
+      </tr>
+    </tbody>
+  </table>
   <ol class="timeline">
-    <li><span>Current</span><div><strong>{{ site.research_focus }}</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a></div></li>
-    <li><span>After my Ph.D.</span><div><strong>Pretraining Algorithms for Large Language Models</strong><br><a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, Baidu</div></li>
     <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a><br>Doctoral research on sequence modeling and pretraining methods</div></li>
     <li><span>2019 – 2020</span><div><strong>Research Assistant</strong><br><a href="https://nercbds.tsinghua.edu.cn/index.html">National Engineering Research Center for Big Data Software</a></div></li>
     <li><span>2018 – 2019</span><div><strong>Search Reliability Engineer</strong><br><a href="https://en.wikipedia.org/wiki/Baidu">Baidu Online Network Technology (Beijing) Co., Ltd.</a></div></li>
