@@ -1,48 +1,3 @@
-- heading: Journal Articles
-  papers:
-    - title: "Deep Time Series Models: A Comprehensive Survey and Benchmark"
-      authors: "Yuxuan Wang*, Haixu Wu*, Jiaxiang Dong*, Yong Liu, Mingsheng Long#, Jianmin Wang"
-      image: Survey
-      venue: "TPAMI"
-      year: 2026
-      venue_url: "https://doi.org/10.1109/TPAMI.2026.3690845"
-      detail: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
-      links:
-        PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11509648"
-        arXiv: "https://arxiv.org/abs/2407.13278"
-        Code: "https://github.com/thuml/Time-Series-Library"
-    - title: "Metadata-Informed Transformers for Informative Time Series Forecasting"
-      authors: "Jiaxiang Dong*, Haixu Wu*#, Yuxuan Wang*, Li Zhang, Jianmin Wang, Mingsheng Long#"
-      image: MetaTST
-      venue: "SCIENTIA SINICA Informationis"
-      short_venue: "SSI"
-      year: 2025
-      venue_url: "https://www.sciengine.com/"
-      detail: "In Chinese"
-      links:
-        PDF: "https://www.sciengine.com/SSI/doi/10.1360/SSI-2024-0397"
-        arXiv: "https://arxiv.org/abs/2410.03806"
-    - title: "Mechanical Equipment Fault Diagnosis Driven by Knowledge"
-      authors: "Jiaxiang Dong, Jiyu Zhai, Xin Ma, Leixian Shen, Li Zhang#"
-      image: computerscience
-      venue: "Computer Science"
-      year: 2023
-      venue_url: "https://www.jsjkx.com/CN/1002-137X/home.shtml"
-      detail: "In Chinese"
-      links:
-        PDF: "https://kns.cnki.net/kcms2/article/abstract?v=dKAmn0h-MOtS9jaAHf_qjMk6rwQ-1S6ERI6_BdJFtdA49-ZhAM40rQAPmfecxKbVwgMRcgjpsM80oqMz1NIupi7GwWYRN4QWevAn0XZJanmjiohG2WBfqM5vrRc0KblEIuf3fuo1icMFZj6Jn4Nbrg==&uniplatform=NZKPT&language=CHS"
-    - title: "Visual Data Analysis with Task-Based Recommendations"
-      authors: "Leixian Shen#, Enya Shen, Zhiwei Tai, Yihao Xu, Jiaxiang Dong, Jianmin Wang"
-      image: DSE
-      venue: "DSE"
-      year: 2022
-      venue_url: "https://link.springer.com/journal/41019"
-      detail: "Data Science and Engineering"
-      links:
-        PDF: "https://link.springer.com/epdf/10.1007/s41019-022-00195-3?sharing_token=p_hj6bYHTQV5IKBU4kER6fe4RwlQNchNByi7wbcMAY6k3p7zOaeOW7fnvRBct8aGNQbjS4CLa-IpcjrbwoSA608ADxx_2-ENa3oZc_rLc8k8k_sTqHanEn9yYtG33dbjHhzI7_EZw_mgt7M0N0meIaFTkUhaZ2CD2wHpvpdtPPg="
-        arXiv: "https://arxiv.org/abs/2205.03183"
-        Code: "https://github.com/ShenLeixian/TaskVis"
-
 - heading: Conference Proceedings
   papers:
     - title: "Diffusion Tuning: Transferring Diffusion Models via Chain of Forgetting"
@@ -116,3 +71,48 @@
       detail: "Symposium on Reliable Distributed Systems"
       links:
         PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8069092"
+
+- heading: Journal Articles
+  papers:
+    - title: "Deep Time Series Models: A Comprehensive Survey and Benchmark"
+      authors: "Yuxuan Wang*, Haixu Wu*, Jiaxiang Dong*, Yong Liu, Mingsheng Long#, Jianmin Wang"
+      image: Survey
+      venue: "TPAMI"
+      year: 2026
+      venue_url: "https://doi.org/10.1109/TPAMI.2026.3690845"
+      detail: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      links:
+        PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11509648"
+        arXiv: "https://arxiv.org/abs/2407.13278"
+        Code: "https://github.com/thuml/Time-Series-Library"
+    - title: "Metadata-Informed Transformers for Informative Time Series Forecasting"
+      authors: "Jiaxiang Dong*, Haixu Wu*#, Yuxuan Wang*, Li Zhang, Jianmin Wang, Mingsheng Long#"
+      image: MetaTST
+      venue: "SCIENTIA SINICA Informationis"
+      short_venue: "SSI"
+      year: 2025
+      venue_url: "https://www.sciengine.com/"
+      detail: "In Chinese"
+      links:
+        PDF: "https://www.sciengine.com/SSI/doi/10.1360/SSI-2024-0397"
+        arXiv: "https://arxiv.org/abs/2410.03806"
+    - title: "Mechanical Equipment Fault Diagnosis Driven by Knowledge"
+      authors: "Jiaxiang Dong, Jiyu Zhai, Xin Ma, Leixian Shen, Li Zhang#"
+      image: computerscience
+      venue: "Computer Science"
+      year: 2023
+      venue_url: "https://www.jsjkx.com/CN/1002-137X/home.shtml"
+      detail: "In Chinese"
+      links:
+        PDF: "https://kns.cnki.net/kcms2/article/abstract?v=dKAmn0h-MOtS9jaAHf_qjMk6rwQ-1S6ERI6_BdJFtdA49-ZhAM40rQAPmfecxKbVwgMRcgjpsM80oqMz1NIupi7GwWYRN4QWevAn0XZJanmjiohG2WBfqM5vrRc0KblEIuf3fuo1icMFZj6Jn4Nbrg==&uniplatform=NZKPT&language=CHS"
+    - title: "Visual Data Analysis with Task-Based Recommendations"
+      authors: "Leixian Shen#, Enya Shen, Zhiwei Tai, Yihao Xu, Jiaxiang Dong, Jianmin Wang"
+      image: DSE
+      venue: "DSE"
+      year: 2022
+      venue_url: "https://link.springer.com/journal/41019"
+      detail: "Data Science and Engineering"
+      links:
+        PDF: "https://link.springer.com/epdf/10.1007/s41019-022-00195-3?sharing_token=p_hj6bYHTQV5IKBU4kER6fe4RwlQNchNByi7wbcMAY6k3p7zOaeOW7fnvRBct8aGNQbjS4CLa-IpcjrbwoSA608ADxx_2-ENa3oZc_rLc8k8k_sTqHanEn9yYtG33dbjHhzI7_EZw_mgt7M0N0meIaFTkUhaZ2CD2wHpvpdtPPg="
+        arXiv: "https://arxiv.org/abs/2205.03183"
+        Code: "https://github.com/ShenLeixian/TaskVis"
