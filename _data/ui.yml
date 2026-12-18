@@ -31,9 +31,9 @@ zh:
   switch_lang: en
   name: 董家祥
   location: 中国，北京
-  title: 物理世界仿真与序列建模
-  description: 董家祥现就职于物原科技（TensorWorld），研究面向机器人的物理世界仿真与学习型物理引擎。博士毕业于清华大学软件学院，研究方向为序列建模与预训练方法。
-  keywords: 董家祥, 物原科技, TensorWorld, 物理世界仿真, 世界模型, 学习型物理引擎, 序列建模, 预训练
+  title: 端到端物理世界模拟器与序列建模
+  description: 董家祥现就职于物原科技（TensorWorld），研究端到端物理世界模拟器，关注世界模型如何预测机器人动作带来的物理变化。博士毕业于清华大学软件学院，研究方向为序列建模与预训练方法。
+  keywords: 董家祥, 物原科技, TensorWorld, 端到端物理世界模拟器, 世界模型, 机器人, 序列建模, 预训练
   skip: 跳至正文
   navigation: 主导航
   about: 关于我

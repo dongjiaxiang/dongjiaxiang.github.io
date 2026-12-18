@@ -2,7 +2,7 @@ url: "https://dongjiaxiang.github.io"
 # baseurl: /dongjiaxiang.github.io
 # Basic Information 
 title: Jiaxiang Dong
-research_focus: Physical World Simulation
+research_focus: End-to-End Physical World Simulators
 tensorworld_url: https://tensorworld.com/
 # subtitle:
 # position: Ph.D.
@@ -28,8 +28,8 @@ address_link: https://www.google.com/maps/place/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%A
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Jiaxiang Dong, TensorWorld, world models, physical world simulators, learned physics engines, robotics, sequence modeling, pretraining
-description: "Jiaxiang Dong works on physical world simulation at TensorWorld, developing learned physics engines for robotics. His doctoral research focused on sequence modeling and pretraining methods."
+keywords: Jiaxiang Dong, TensorWorld, world models, end-to-end physical world simulators, robotics, sequence modeling, pretraining
+description: "Jiaxiang Dong studies end-to-end physical world simulators at TensorWorld, focusing on how world models predict the physical consequences of robot actions. His doctoral research focused on sequence modeling and pretraining methods."
 
 
 # Links 
