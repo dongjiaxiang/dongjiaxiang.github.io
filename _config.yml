@@ -26,8 +26,8 @@ address_link: https://www.google.com/maps/place/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%A
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: Jiaxiang Dong, TensorWorld, world models, LLM pretraining, time series, representation learning
-description: "Jiaxiang Dong works at TensorWorld, where he conducts research on world models. His previous work includes LLM pretraining at Baidu and time series representation learning at Tsinghua University."
+keywords: Jiaxiang Dong, TensorWorld, world models, physical world simulators, learned physics engines, robotics, sequence modeling, pretraining
+description: "Jiaxiang Dong develops world models that serve as learned physics engines for robotics at TensorWorld. His doctoral research focused on sequence modeling and pretraining methods."
 
 
 # Links 

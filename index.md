@@ -6,7 +6,7 @@ layout: homepage
   <img class="portrait" src="./{{ site.avatar }}" width="800" height="1120" alt="{{ site.title }}" fetchpriority="high">
   <div class="identity">
     <h1 id="name">{{ site.title }}</h1>
-    <p>World Models · <a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></p>
+    <p>World Simulation · <a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></p>
     <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{ site.address }}</span>
   </div>
   <div class="contacts">
@@ -19,8 +19,9 @@ layout: homepage
 <div class="content" markdown="0">
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>About Me</h2>
-  <p>I currently work at <a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a>, where I conduct research on <strong>world models</strong>. Previously, I developed algorithms for pretraining large language models (LLMs) as part of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>.</p>
-  <p>I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a>’s <a href="https://www.thss.tsinghua.edu.cn/">School of Software</a> in 2025. Under the supervision of Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>, I focused on <strong>pretraining and representation learning for time series</strong>.</p>
+  <p>I currently work at <a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a>, where I develop <strong>world models that serve as learned physics engines</strong> for robotics. These <a href="https://research.tensorworld.com/blog/tensororbit?lang=en">physical world simulators</a> predict how objects move, slip, or deform in response to a robot’s actions.</p>
+  <p>Previously, I developed algorithms for pretraining large language models (LLMs) as part of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>.</p>
+  <p>In 2025, I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a>’s <a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, where I was advised by Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>. My doctoral research focused on <strong>sequence modeling and pretraining methods</strong>.</p>
 </section>
 
 {% include projects.md %}
@@ -28,9 +29,9 @@ layout: homepage
 <section id="experience" class="background" aria-labelledby="experience-title">
   <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>Education &amp; Experience</h2>
   <ol class="timeline">
-    <li><span>Current</span><div><strong>World Model Research</strong><br><a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></div></li>
+    <li><span>Current</span><div><strong>Physical World Simulation and Learned Physics Engines</strong><br><a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></div></li>
     <li><span>After my Ph.D.</span><div><strong>Pretraining Algorithms for Large Language Models</strong><br><a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, Baidu</div></li>
-    <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a><br>Doctoral research on pretraining and representation learning for time series</div></li>
+    <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a><br>Doctoral research on sequence modeling and pretraining methods</div></li>
     <li><span>2019 – 2020</span><div><strong>Research Assistant</strong><br><a href="https://nercbds.tsinghua.edu.cn/index.html">National Engineering Research Center for Big Data Software</a></div></li>
     <li><span>2018 – 2019</span><div><strong>Search Reliability Engineer</strong><br><a href="https://en.wikipedia.org/wiki/Baidu">Baidu Online Network Technology (Beijing) Co., Ltd.</a></div></li>
     <li><span>2016 – 2018</span><div><strong>M.S. in Computer Science and Technology</strong><br><a href="https://cc.nankai.edu.cn/">College of Computer Science</a>, <a href="https://www.nankai.edu.cn">Nankai University</a></div></li>
