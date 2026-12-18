@@ -17,6 +17,8 @@ en:
   traffic: Site traffic
   traffic_hint: Site traffic across both languages. Visitor counts are estimated per browser by Vercount.
   views: Page views
+  views_start: Starts at
+  visitor_unit: Per browser
   visitors: Visitors
   scholar: Google Scholar
   search: Search papers
@@ -52,6 +54,8 @@ zh:
   traffic: 访问统计
   traffic_hint: 访问统计包含中英文页面，访客数由 Vercount 按浏览器估算。
   views: 总浏览量
+  views_start: 起始值
+  visitor_unit: 按浏览器估算
   visitors: 总访客数
   scholar: Google Scholar
   search: 搜索论文

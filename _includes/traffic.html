@@ -23,7 +23,13 @@
     </a>
   </h2>
   <dl>
-    <div><dt>{{ ui.views }}</dt><dd id="views"></dd></div>
-    <div><dt>{{ ui.visitors }}</dt><dd id="visitors"></dd></div>
+    <div>
+      <dt>{{ ui.views }}</dt>
+      <dd><span id="views" data-start="{{ site.page_view_baseline }}"></span><small>{{ ui.views_start }} {{ site.page_view_baseline }}</small></dd>
+    </div>
+    <div>
+      <dt>{{ ui.visitors }}</dt>
+      <dd><span id="visitors"></span><small>{{ ui.visitor_unit }}</small></dd>
+    </div>
   </dl>
 </section>
