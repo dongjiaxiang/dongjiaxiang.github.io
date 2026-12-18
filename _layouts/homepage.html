@@ -1,3 +1,4 @@
+{% assign asset_version = site.time | date: '%s' %}
 {% assign ui = site.data.ui[page.lang] %}
 {% assign display_name = ui.name | default: site.title %}
 {% capture full_title %}{{ display_name }} | {{ ui.title }}{% endcapture %}
@@ -18,8 +19,8 @@
   <meta property="og:image" content="{{ site.avatar | absolute_url }}">
   <meta property="og:type" content="profile">
   <link rel="icon" href="/assets/img/signal.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/style.css">
-  <link rel="stylesheet" href="/assets/css/publications.css">
+  <link rel="stylesheet" href="/assets/css/style.css?v={{ asset_version }}">
+  <link rel="stylesheet" href="/assets/css/publications.css?v={{ asset_version }}">
   <script>
     // Beijing is UTC+8. Set the initial colors before the browser paints.
     function beijingTheme(now = Date.now()) {
@@ -33,7 +34,7 @@
     }
     document.documentElement.dataset.theme = beijingTheme().theme;
   </script>
-  <script defer src="/assets/js/homepage.js"></script>
+  <script defer src="/assets/js/homepage.js?v={{ asset_version }}"></script>
 </head>
 <body>
   {% include icons.html %}
