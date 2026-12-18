@@ -5,7 +5,7 @@ lang: en
 
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>About Me</h2>
-  <p>I am currently at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where I develop <strong>world models that serve as physical world simulators</strong>. My research focuses on learning the underlying dynamics of physical interactions from real-world observations.</p>
+  <p>I am currently at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where I develop <strong>world models that serve as physical world simulators</strong>. I study how these models can use visual observations and a given robot action to predict when objects come into contact and how they move or deform.</p>
   <p>Previously, I was a member of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, where I researched <strong>pretraining algorithms for large language models</strong>.</p>
   <p>I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a> in 2025. My doctoral research, supervised by Professors <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>, focused on <strong>time series pretraining methods</strong>.</p>
 </section>
