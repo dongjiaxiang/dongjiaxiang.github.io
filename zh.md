@@ -6,7 +6,7 @@ permalink: /zh/
 
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>关于我</h2>
-  <p>我目前在<a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a>研究<strong>用于物理模拟的世界模型</strong>。我关注如何让模型从真实世界的观测数据中学习物理交互的动力学规律，并据此预测机器人操作过程中物体的运动与形变。</p>
+  <p>我目前就职于<a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a>，研究如何利用<strong>世界模型实现物理世界模拟</strong>。我主要关注如何从真实世界的观测数据中学习物理交互背后的动力学规律。</p>
   <p>此前，我在百度<a href="https://ernie.baidu.com/">文心预训练团队</a>主要研究大语言模型的预训练方法。</p>
   <p>我于 2025 年在<a href="https://www.tsinghua.edu.cn/">清华大学</a>获得软件工程博士学位，师从<a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">张力</a>教授和<a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">龙明盛</a>教授。我的博士课题聚焦于<strong>序列建模与预训练方法</strong>。</p>
 </section>
