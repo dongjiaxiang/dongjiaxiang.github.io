@@ -28,7 +28,8 @@ lang: en
 <section id="awards" class="background" aria-labelledby="awards-title">
   <h2 id="awards-title"><svg aria-hidden="true"><use href="#award"/></svg>Selected Awards</h2>
   <ul class="records">
-    <li><span>2023, 2024</span>Comprehensive Excellence Award of Tsinghua</li>
+    <li><span>2025</span>Qihang Award, School of Software, Tsinghua University</li>
+    <li><span>2023, 2024</span>Tsinghua University Comprehensive Excellence Scholarship</li>
     <li><span>2019</span>Excellent Thesis Award for Master of Engineering, Tianjin (Top 5%)</li>
     <li><span>2015</span>Oracle Database 10g Administrator Certified Master (OCM)</li>
     <li><span>2014</span>Oracle Database 10g Administrator Certified Professional (OCP)</li>

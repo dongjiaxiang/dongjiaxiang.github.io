@@ -29,7 +29,8 @@ permalink: /zh/
 <section id="awards" class="background" aria-labelledby="awards-title">
   <h2 id="awards-title"><svg aria-hidden="true"><use href="#award"/></svg>荣誉与奖励</h2>
   <ul class="records">
-    <li><span>2023, 2024</span>清华大学综合优秀奖</li>
+    <li><span>2025</span>清华大学软件学院启航奖</li>
+    <li><span>2023, 2024</span>清华大学综合优秀奖学金</li>
     <li><span>2019</span>天津市优秀工程硕士学位论文（前 5%）</li>
     <li><span>2015</span>Oracle Database 10g Administrator Certified Master (OCM)</li>
     <li><span>2014</span>Oracle Database 10g Administrator Certified Professional (OCP)</li>
