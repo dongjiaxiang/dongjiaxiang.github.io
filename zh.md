@@ -7,7 +7,7 @@ permalink: /zh/
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>关于我</h2>
   <p>我目前就职于<a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a>，研究如何利用<strong>世界模型实现物理世界模拟</strong>。我主要关注如何从真实世界的观测数据中学习物理交互背后的动力学规律。</p>
-  <p>此前，我在百度<a href="https://ernie.baidu.com/">文心预训练团队</a>主要研究大语言模型的预训练方法。</p>
+  <p>此前，我在百度<a href="https://ernie.baidu.com/">文心预训练团队</a>主要研究<strong>大语言模型预训练算法</strong>。</p>
   <p>我于 2025 年在<a href="https://www.tsinghua.edu.cn/">清华大学</a>获得软件工程博士学位，师从<a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">张力</a>教授和<a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">龙明盛</a>教授。我的博士课题聚焦于<strong>序列建模与预训练方法</strong>。</p>
 </section>
 
@@ -16,8 +16,8 @@ permalink: /zh/
 <section id="experience" class="background" aria-labelledby="experience-title">
   <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>教育与工作经历</h2>
   <ol class="timeline">
-    <li><span>目前</span><div><strong>用于物理模拟的世界模型</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a></div></li>
-    <li><span>博士毕业后</span><div><strong>大语言模型预训练方法研究</strong><br>百度<a href="https://ernie.baidu.com/">文心预训练团队</a></div></li>
+    <li><span>目前</span><div><strong>基于世界模型的物理模拟</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">物原科技（TensorWorld）</a></div></li>
+    <li><span>博士毕业后</span><div><strong>大语言模型预训练算法</strong><br>百度<a href="https://ernie.baidu.com/">文心预训练团队</a></div></li>
     <li><span>2020 – 2025</span><div><strong>软件工程博士</strong><br><a href="https://www.tsinghua.edu.cn/">清华大学</a><a href="https://www.thss.tsinghua.edu.cn/">软件学院</a><br>研究序列建模与预训练方法</div></li>
     <li><span>2019 – 2020</span><div><strong>研究助理</strong><br><a href="https://www.thss.tsinghua.edu.cn/info/1033/1106.htm">大数据系统软件国家工程研究中心</a></div></li>
     <li><span>2018 – 2019</span><div><strong>搜索可靠性工程师</strong><br><a href="https://www.baidu.com/">百度在线网络技术（北京）有限公司</a></div></li>
