@@ -1,5 +1,7 @@
 const root = document.documentElement;
+const canvas = document.querySelector('#surface');
 const theme = document.querySelector('#theme');
+const language = document.querySelector('#language');
 const nav = document.querySelector('#nav');
 const toggle = document.querySelector('#toggle');
 root.classList.add('js');
@@ -59,6 +61,7 @@ function highlightSection() {
     entry.section.getBoundingClientRect().top >= 60);
   const active = bottom ? target || sections[sections.length - 1] :
     sections.filter(({ section }) => section.getBoundingClientRect().top < 110).pop();
+  language.hash = active && active.link.hash !== '#about' ? active.link.hash : '';
   sections.forEach(entry => {
     if (entry === active) entry.link.setAttribute('aria-current', 'location');
     else entry.link.removeAttribute('aria-current');
@@ -73,7 +76,7 @@ const query = document.querySelector('#query');
 const year = document.querySelector('#year');
 const groups = document.querySelectorAll('.group');
 const papers = [...document.querySelectorAll('article')].map(row => ({
-  row, text: row.textContent.toLowerCase().replace(/[*#]/g, '').replace(/\s+/g, ' ')
+  row, text: (row.textContent + ' ' + (row.dataset.alt || '')).toLowerCase().replace(/[*#]/g, '').replace(/\s+/g, ' ')
 }));
 
 function filterPapers() {
@@ -87,7 +90,9 @@ function filterPapers() {
   groups.forEach(group => { group.hidden = !group.querySelector('article:not([hidden])'); });
   document.querySelector('#empty').hidden = count > 0;
   document.querySelector('.legend').hidden = !count;
-  document.querySelector('#status').textContent = count + (count === 1 ? ' publication' : ' publications');
+  document.querySelector('#status').textContent = root.lang === 'zh-CN'
+    ? count + ' 篇论文'
+    : count + (count === 1 ? ' publication' : ' publications');
   highlightSection();
 }
 query.addEventListener('input', filterPapers);
@@ -97,11 +102,32 @@ document.querySelector('#reset').addEventListener('click', () => {
   filterPapers();
   query.focus();
 });
+// Pass only the current tab's filters and temporary theme to the other language.
+const switchKey = 'homepage-language-switch';
+language.addEventListener('click', () => {
+  try {
+    sessionStorage.setItem(switchKey, JSON.stringify({
+      lang: language.lang, time: Date.now(), query: query.value, year: year.value,
+      mode: root.dataset.theme, manualUntil
+    }));
+  } catch { /* The ordinary link also works with storage disabled. */ }
+});
+try {
+  const state = JSON.parse(sessionStorage.getItem(switchKey));
+  sessionStorage.removeItem(switchKey);
+  if (state && state.lang === root.lang && Date.now() - state.time < 30000) {
+    query.value = state.query;
+    year.value = state.year;
+    if (state.manualUntil > Date.now()) {
+      manualUntil = state.manualUntil;
+      renderTheme(state.mode);
+    }
+  }
+} catch { /* Use defaults when storage is unavailable. */ }
 document.querySelector('.filters').hidden = false;
 filterPapers();
 
 // A synthetic time-series surface. Draw once per size or palette change.
-const canvas = document.querySelector('#surface');
 function drawSurface() {
   const width = canvas.clientWidth;
   const height = canvas.clientHeight;

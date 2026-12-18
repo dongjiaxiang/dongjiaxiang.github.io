@@ -60,7 +60,19 @@ nav a { position: relative; display: grid; align-items: center; height: 100%; co
 nav a[aria-current] { color: var(--accent); }
 nav a[aria-current]::after { content: ''; position: absolute; inset: auto 0 0; height: 2px; background: var(--accent); }
 .bar button { display: grid; place-items: center; width: 40px; height: 40px; }
-#theme { margin-left: 30px; }
+#language {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 26px;
+  min-height: 40px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+#language::before { content: ''; height: 18px; border-left: 1px solid var(--border); margin-right: 14px; }
+#language:hover { color: var(--accent); }
+#theme { margin-left: 9px; }
 #toggle { display: none; }
 
 #about { height: clamp(160px, 14vw, 242px); background: linear-gradient(to bottom, var(--panel),var(--paper)); }
@@ -102,12 +114,22 @@ h1 { margin: 20px 0 4px; font-size: 32px; }
 .records li { padding: 9px 0; }
 footer { border-top: 1px solid var(--line); padding: 26px 0; justify-content: space-between; font-size: 14px; color: var(--muted); }
 footer a { gap: 6px; }
+html:lang(zh) {
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+  .brand, h1, h2, h3, h4:lang(zh) { letter-spacing: normal; }
+  .bio { line-height: 1.9; }
+  .bio a { display: inline; }
+  .timeline, .records { line-height: 1.8; }
+}
+
 @media (max-width: 1080px) {
   .wrap { width: 92%; }
   .layout { grid-template-columns: 212px minmax(0,1fr); gap: 32px; }
   .bio { font-size: 16px; }
   .brand { font-size: 17px; }
-  #theme { margin-left: 14px; }
+  #language { margin-left: 14px; }
+  #language::before { margin-right: 6px; }
+  #theme { margin-left: 5px; }
   nav { gap: 17px; }
   nav a { font-size: 14px; }
   .contacts { font-size: 13.5px; }
@@ -135,6 +157,9 @@ footer a { gap: 6px; }
 @media (max-width: 760px) {
   :root { --bar: 59px; }
   .bar { flex-wrap: wrap; }
+  #language { margin-left: 0; gap: 4px; }
+  #language::before { display: none; }
+  #theme { margin-left: 3px; }
   .brand { gap: 9px; font-size: 16px; }
   .brand img { width: 27px; height: 27px; }
   nav { order: 1; width: 100%; height: auto; background: var(--paper); gap: 0; justify-content: space-between; }

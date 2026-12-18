@@ -1,24 +1,11 @@
 ---
 layout: homepage
+lang: en
 ---
 
-<aside class="profile" aria-labelledby="name">
-  <img class="portrait" src="./{{ site.avatar }}" width="800" height="1120" alt="{{ site.title }}" fetchpriority="high">
-  <div class="identity">
-    <h1 id="name">{{ site.title }}</h1>
-    <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{ site.address }}</span>
-  </div>
-  <div class="contacts">
-    <a href="mailto:{{ site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>{{ site.email }}</a>
-    <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#scholar"/></svg>Google Scholar<svg aria-hidden="true"><use href="#outward"/></svg></a>
-    <a href="{{ site.github_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#outward"/></svg></a>
-  </div>
-</aside>
-
-<div class="content" markdown="0">
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>About Me</h2>
-  <p>I work at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where I build <strong>physical world simulators</strong> for robotics. These world models act as learned physics engines, predicting how objects move, slip, or deform as a robot manipulates them.</p>
+  <p>I am currently at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where my research focuses on <strong>physical world simulation for robotics</strong>. I am particularly interested in developing world models that learn the underlying dynamics of physical interactions and serve as learned physics engines.</p>
   <p>Previously, I was part of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, where I developed algorithms for pretraining large language models.</p>
   <p>I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a> in 2025. My doctoral research, supervised by Professors <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>, focused on <strong>sequence modeling and pretraining methods</strong>.</p>
 </section>
@@ -59,4 +46,3 @@ layout: homepage
     <li><span>2023</span>Knowledge Discovery and Data Mining (KDD)</li>
   </ul>
 </section>
-</div>

@@ -39,6 +39,7 @@ article:last-child { border: none; padding-bottom: 8px; }
 .venue a:hover { background: #173984; }
 h4 { font-size: 19px; line-height: 1.35; letter-spacing: -.016em; font-weight: 620; text-wrap: pretty; }
 h4 a { color: var(--ink); }
+h4:lang(zh) { line-height: 1.55; }
 .authors { margin-top: 6px; font-size: 14.5px; line-height: 1.55; }
 .authors strong { text-decoration: underline; text-underline-offset: 3px; }
 .journal { font-size: 14px; color: var(--muted); font-style: italic; margin: 3px 0 0; }

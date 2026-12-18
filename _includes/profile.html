@@ -1,0 +1,12 @@
+<aside class="profile" aria-labelledby="name">
+  <img class="portrait" src="{{ site.avatar | relative_url }}" width="800" height="1120" alt="{{ display_name }}" fetchpriority="high">
+  <div class="identity">
+    <h1 id="name">{{ display_name }}</h1>
+    <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{ ui.location | default: site.address }}</span>
+  </div>
+  <div class="contacts">
+    <a href="mailto:{{ site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>{{ site.email }}</a>
+    <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#scholar"/></svg>{{ ui.scholar }}<svg aria-hidden="true"><use href="#outward"/></svg></a>
+    <a href="{{ site.github_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#outward"/></svg></a>
+  </div>
+</aside>

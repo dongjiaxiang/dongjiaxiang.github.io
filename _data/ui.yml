@@ -1,0 +1,61 @@
+en:
+  locale: en
+  alternate: /zh/
+  switch_to: 中文
+  switch_lang: zh-CN
+  skip: Skip to content
+  navigation: Main navigation
+  about: About
+  publications: Publications
+  experience: Experience
+  awards: Awards
+  service: Service
+  dark: Dark mode
+  theme_hint: Toggle theme until the next 06:00 or 18:00 Beijing time
+  top: Back to top
+  scholar: Google Scholar
+  search: Search papers
+  search_hint: Search titles, authors and venues
+  year: Filter by publication year
+  all_years: All years
+  empty: No matching publications.
+  reset: Clear filters
+  figure: View full figure for
+  equal: Equal contribution
+  corresponding: Corresponding author
+  in_chinese: In Chinese
+zh:
+  locale: zh-CN
+  alternate: /
+  switch_to: English
+  switch_lang: en
+  name: 董家祥
+  location: 中国，北京
+  title: 物理世界仿真与序列建模
+  description: 董家祥现就职于物原科技（TensorWorld），研究面向机器人的物理世界仿真与学习型物理引擎。博士毕业于清华大学软件学院，研究方向为序列建模与预训练方法。
+  keywords: 董家祥, 物原科技, TensorWorld, 物理世界仿真, 世界模型, 学习型物理引擎, 序列建模, 预训练
+  skip: 跳至正文
+  navigation: 主导航
+  about: 关于我
+  publications: 学术论文
+  experience: 教育与工作经历
+  awards: 荣誉与奖励
+  service: 学术服务
+  dark: 深色模式
+  theme_hint: 手动切换主题，至北京时间早上 6 点或晚上 6 点恢复自动切换
+  top: 返回顶部
+  scholar: Google Scholar
+  search: 搜索论文
+  search_hint: 搜索论文标题、作者、会议或期刊
+  year: 按发表年份筛选
+  all_years: 全部年份
+  empty: 没有找到匹配的论文。
+  reset: 清除筛选
+  figure: 查看论文原图
+  equal: 同等贡献
+  corresponding: 通讯作者
+  in_chinese: 中文
+  links:
+    Code: 代码
+    Slides: 幻灯片
+    Poster: 海报

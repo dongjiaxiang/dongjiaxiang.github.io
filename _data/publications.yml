@@ -1,4 +1,5 @@
 - heading: Conference Proceedings
+  heading_zh: 会议论文
   papers:
     - title: "Diffusion Tuning: Transferring Diffusion Models via Chain of Forgetting"
       authors: "Jincheng Zhong*, Xingzhuo Guo*, Jiaxiang Dong, Mingsheng Long#"
@@ -73,6 +74,7 @@
         PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8069092"
 
 - heading: Journal Articles
+  heading_zh: 期刊论文
   papers:
     - title: "Deep Time Series Models: A Comprehensive Survey and Benchmark"
       authors: "Yuxuan Wang*, Haixu Wu*, Jiaxiang Dong*, Yong Liu, Mingsheng Long#, Jianmin Wang"
@@ -86,9 +88,11 @@
         arXiv: "https://arxiv.org/abs/2407.13278"
         Code: "https://github.com/thuml/Time-Series-Library"
     - title: "Metadata-Informed Transformers for Informative Time Series Forecasting"
+      title_zh: "面向富信息时序预测的元数据变换器网络"
       authors: "Jiaxiang Dong*, Haixu Wu*#, Yuxuan Wang*, Li Zhang, Jianmin Wang, Mingsheng Long#"
       image: MetaTST
       venue: "SCIENTIA SINICA Informationis"
+      venue_zh: "中国科学：信息科学"
       short_venue: "SSI"
       year: 2025
       venue_url: "https://www.sciengine.com/"
@@ -97,9 +101,11 @@
         PDF: "https://www.sciengine.com/SSI/doi/10.1360/SSI-2024-0397"
         arXiv: "https://arxiv.org/abs/2410.03806"
     - title: "Mechanical Equipment Fault Diagnosis Driven by Knowledge"
+      title_zh: "知识驱动的机械设备故障诊断"
       authors: "Jiaxiang Dong, Jiyu Zhai, Xin Ma, Leixian Shen, Li Zhang#"
       image: computerscience
       venue: "Computer Science"
+      venue_zh: "计算机科学"
       year: 2023
       venue_url: "https://www.jsjkx.com/CN/1002-137X/home.shtml"
       detail: "In Chinese"
