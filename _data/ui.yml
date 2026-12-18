@@ -14,10 +14,9 @@ en:
   dark: Dark mode
   theme_hint: Toggle theme until the next 06:00 or 18:00 Beijing time
   top: Back to top
-  traffic: Site traffic
-  traffic_hint: Site traffic includes the starting values shown. Vercount estimates new visitors per browser across both languages.
+  traffic: Adjusted traffic
+  traffic_hint: Adjusted traffic across both languages. Vercount estimates visitors per browser.
   views: Page views
-  counter_start: Starts at
   visitors: Visitors
   scholar: Google Scholar
   search: Search papers
@@ -38,7 +37,7 @@ zh:
   name: 董家祥
   location: 中国，北京
   title: 世界模型、物理模拟与序列建模
-  description: 董家祥现就职于物原科技（TensorWorld），研究用于物理模拟的世界模型，关注机器人操作过程中物体的运动与形变。博士毕业于清华大学软件学院，博士期间研究序列建模与预训练方法。
+  description: 董家祥现就职于物原科技（TensorWorld），研究用于物理模拟的世界模型，关注机器人操作过程中物体的运动与形变。博士毕业于清华大学软件学院，博士期间研究时间序列预训练方法。
   keywords: 董家祥, 物原科技, TensorWorld, 世界模型, 物理模拟, 机器人, 序列建模, 预训练
   skip: 跳至正文
   navigation: 主导航
@@ -50,10 +49,9 @@ zh:
   dark: 深色模式
   theme_hint: 手动切换主题，至北京时间早上 6 点或晚上 6 点恢复自动切换
   top: 返回顶部
-  traffic: 访问统计
-  traffic_hint: 访问统计包含标注的起始值。中英文页面共用统计，新增访客数由 Vercount 按浏览器估算。
+  traffic: 访问统计（调整后）
+  traffic_hint: 访问统计（调整后）涵盖中英文页面，访客数由 Vercount 按浏览器估算。
   views: 总浏览量
-  counter_start: 起始值
   visitors: 总访客数
   scholar: Google Scholar
   search: 搜索论文

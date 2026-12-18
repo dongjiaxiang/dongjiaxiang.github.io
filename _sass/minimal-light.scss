@@ -257,9 +257,11 @@ html:lang(zh) {
 .traffic dt { font-size: 12px; line-height: 1.4; color: var(--muted); }
 .traffic dd { margin: 4px 0 0; color: var(--ink); }
 .traffic dd span { font: 600 21px/1.15 var(--mono); letter-spacing: -.04em; }
-.traffic dd small { display: block; font-size: 12px; line-height: 1.4; color: var(--muted); }
 @media (min-width: 901px) and (max-width: 1080px) {
   .traffic { padding-inline: 12px; }
+  .traffic .orbit { width: 60px; right: 2px; }
+  .traffic h2 { font-size: 13px; }
+  .traffic h2 a { gap: 4px; }
   .traffic dl div + div { padding-left: 11px; }
   .traffic dd span { font-size: 18px; }
 }
