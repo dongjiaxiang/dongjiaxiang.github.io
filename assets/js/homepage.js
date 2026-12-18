@@ -4,18 +4,34 @@ const nav = document.querySelector('#nav');
 const toggle = document.querySelector('#toggle');
 root.classList.add('js');
 
-function renderTheme() {
-  const dark = root.dataset.theme === 'dark';
+let themeTimer;
+let manualUntil = 0;
+
+function renderTheme(mode) {
+  const changed = root.dataset.theme !== mode;
+  root.dataset.theme = mode;
+  const dark = mode === 'dark';
   theme.setAttribute('aria-pressed', String(dark));
   theme.querySelector('use').setAttribute('href', dark ? '#sun' : '#moon');
+  if (changed) drawSurface();
 }
-renderTheme();
-theme.hidden = false;
+
+function syncTheme() {
+  const now = Date.now();
+  const schedule = beijingTheme(now);
+  if (now >= manualUntil) renderTheme(schedule.theme);
+  clearTimeout(themeTimer);
+  themeTimer = setTimeout(syncTheme, schedule.nextChange - now);
+}
+
 theme.addEventListener('click', () => {
-  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  renderTheme();
-  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+  manualUntil = beijingTheme().nextChange;
+  renderTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
 });
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) syncTheme();
+});
+window.addEventListener('pageshow', syncTheme);
 
 function setMenu(open) {
   toggle.setAttribute('aria-expanded', String(open));
@@ -178,4 +194,5 @@ function drawSurface() {
   ctx.fillRect(0,0,width,height);
 }
 new ResizeObserver(drawSurface).observe(canvas);
-theme.addEventListener('click',drawSurface);
+syncTheme();
+theme.hidden = false;

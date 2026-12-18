@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }} | Time Series Research</title>
+  <title>{{ site.title }} | World Models and Time Series</title>
   <meta name="description" content="{{ site.description | escape }}">
   <meta name="keywords" content="{{ site.keywords | escape }}">
   <link rel="canonical" href="{{ '/' | absolute_url }}">
-  <meta property="og:title" content="{{ site.title }} | Time Series Research">
+  <meta property="og:title" content="{{ site.title }} | World Models and Time Series">
   <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:image" content="{{ site.avatar | absolute_url }}">
   <meta property="og:type" content="profile">
@@ -15,7 +15,17 @@
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/publications.css">
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch {}
+    // Beijing is UTC+8. Set the initial colors before the browser paints.
+    function beijingTheme(now = Date.now()) {
+      const hour = 3600000;
+      const local = now + 8 * hour;
+      const day = 24 * hour;
+      const time = local % day;
+      const light = time >= 6 * hour && time < 18 * hour;
+      const next = time < 6 * hour ? 6 : light ? 18 : 30;
+      return { theme: light ? 'light' : 'dark', nextChange: now + next * hour - time };
+    }
+    document.documentElement.dataset.theme = beijingTheme().theme;
   </script>
   <script defer src="./assets/js/homepage.js"></script>
 </head>
@@ -32,7 +42,7 @@
         <a href="#awards">Awards</a>
         <a href="#service">Service</a>
       </nav>
-      <button id="theme" aria-label="Dark mode" aria-pressed="false" hidden>
+      <button id="theme" title="Toggle theme until the next 06:00 or 18:00 Beijing time" aria-label="Dark mode" aria-pressed="false" hidden>
         <svg aria-hidden="true"><use href="#moon"/></svg>
       </button>
       <button id="toggle" aria-controls="nav" aria-expanded="false" aria-label="Navigation">
