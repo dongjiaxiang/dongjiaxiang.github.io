@@ -6,7 +6,7 @@ layout: homepage
   <img class="portrait" src="./{{ site.avatar }}" width="800" height="1120" alt="{{ site.title }}" fetchpriority="high">
   <div class="identity">
     <h1 id="name">{{ site.title }}</h1>
-    <p>World Simulation · <a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></p>
+    <p>{{ site.research_focus }}<br><a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></p>
     <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{ site.address }}</span>
   </div>
   <div class="contacts">
@@ -29,7 +29,7 @@ layout: homepage
 <section id="experience" class="background" aria-labelledby="experience-title">
   <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>Education &amp; Experience</h2>
   <ol class="timeline">
-    <li><span>Current</span><div><strong>Physical World Simulation and Learned Physics Engines</strong><br><a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a></div></li>
+    <li><span>Current</span><div><strong>{{ site.research_focus }} for Robotics</strong><br><a href="https://www.tensorworld.com/" title="TensorWorld (物原科技)">TensorWorld</a><br>Developing learned physics engines to simulate robot–object interactions</div></li>
     <li><span>After my Ph.D.</span><div><strong>Pretraining Algorithms for Large Language Models</strong><br><a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, Baidu</div></li>
     <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a><br>Doctoral research on sequence modeling and pretraining methods</div></li>
     <li><span>2019 – 2020</span><div><strong>Research Assistant</strong><br><a href="https://nercbds.tsinghua.edu.cn/index.html">National Engineering Research Center for Big Data Software</a></div></li>
