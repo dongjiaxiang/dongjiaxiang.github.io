@@ -2,40 +2,59 @@
 layout: homepage
 ---
 
-## About Me
+<aside class="profile" aria-labelledby="name">
+  <img class="portrait" src="./{{ site.avatar }}" width="800" height="1120" alt="{{ site.title }}" fetchpriority="high">
+  <div class="identity">
+    <h1 id="name">{{ site.title }}</h1>
+    <p>Ph.D. in Software Engineering</p>
+    <span class="location"><svg aria-hidden="true"><use href="#pin"/></svg>{{ site.address }}</span>
+  </div>
+  <div class="contacts">
+    <a href="mailto:{{ site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>{{ site.email }}</a>
+    <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#scholar"/></svg>Google Scholar<svg aria-hidden="true"><use href="#outward"/></svg></a>
+    <a href="{{ site.github_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#outward"/></svg></a>
+  </div>
+</aside>
 
-I received my Ph.D. degree from <a href="https://www.thss.tsinghua.edu.cn/" target="_blank"> School of Software</a>, <a href="https://www.tsinghua.edu.cn/" target="_blank"> Tsinghua University</a>, advised by Prof.<a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm" target="_blank"> Li Zhang</a> and Prof.<a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm" target="_blank"> Mingsheng Long</a>. ​My research focuses on deep time series analysis and self-supervised pre-training of time series. I am committed to advancing research that can be applied to meaningful real-world scenarios.
+<div class="content" markdown="0">
+<section class="bio" aria-labelledby="bio-title">
+  <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>About Me</h2>
+  <p>I study <strong>deep learning for time series</strong>. My work focuses on self-supervised pre-training, forecasting, and evaluating models across real-world datasets.</p>
+  <p>I earned my Ph.D. in Software Engineering at <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a>’s <a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, where I was advised by Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>.</p>
+</section>
 
-{% include_relative _includes/projects.md %}
+{% include projects.md %}
 
-\* Equal Contribution, # Corresponding Author
+<section id="experience" class="background" aria-labelledby="experience-title">
+  <h2 id="experience-title"><svg aria-hidden="true"><use href="#scholar"/></svg>Education &amp; Experience</h2>
+  <ol class="timeline">
+    <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a></div></li>
+    <li><span>2019 – 2020</span><div><strong>Research Assistant</strong><br><a href="https://nercbds.tsinghua.edu.cn/index.html">National Engineering Research Center for Big Data Software</a></div></li>
+    <li><span>2018 – 2019</span><div><strong>Search Reliability Engineer</strong><br><a href="https://en.wikipedia.org/wiki/Baidu">Baidu Online Network Technology (Beijing) Co., Ltd.</a></div></li>
+    <li><span>2016 – 2018</span><div><strong>M.S. in Computer Science and Technology</strong><br><a href="https://cc.nankai.edu.cn/">College of Computer Science</a>, <a href="https://www.nankai.edu.cn">Nankai University</a></div></li>
+    <li><span>2012 – 2016</span><div><strong>B.S. in Software Engineering</strong><br><a href="https://ss.tiangong.edu.cn">School of Software</a>, <a href="https://www.tiangong.edu.cn/main.htm">Tianjin Polytechnic University</a></div></li>
+  </ol>
+</section>
 
-## Education and Experience
+<section id="awards" class="background" aria-labelledby="awards-title">
+  <h2 id="awards-title"><svg aria-hidden="true"><use href="#award"/></svg>Selected Awards</h2>
+  <ul class="records">
+    <li><span>2023, 2024</span>Comprehensive Excellence Award of Tsinghua</li>
+    <li><span>2019</span>Excellent Thesis Award for Master of Engineering, Tianjin (Top 5%)</li>
+    <li><span>2015</span>Oracle Database 10g Administrator Certified Master (OCM)</li>
+    <li><span>2014</span>Oracle Database 10g Administrator Certified Professional (OCP)</li>
+    <li><span>2014</span>Oracle Database SQL Certified Expert</li>
+  </ul>
+</section>
 
-- **[2020-2025]** Ph.D in Software Engineering, <a href="https://www.thss.tsinghua.edu.cn" target="_blank"> School of Software</a>, <a href="https://www.tsinghua.edu.cn/en" target="_blank"> Tsinghua University</a>.
-- **[2019-2020]** Research Assistant, <a href="https://nercbds.tsinghua.edu.cn/index.html" target="_blank">National Engineering Research Center for Big Data Software</a>.
-- **[2018-2019]** Search Reliability Engineer, <a href="https://en.wikipedia.org/wiki/Baidu" target="_blank">Baidu Online Network Technology (Beijing) Co.,Ltd</a>.
-- **[2016-2018]** M.S Computer science and technology, <a href="https://cc.nankai.edu.cn" target="_blank">College of Computer</a>, <a href="https://www.nankai.edu.cn" target="_blank">NanKai University</a>.
-- **[2012-2016]** B.S Software Engineering, <a href="https://ss.tiangong.edu.cn" target="_blank">School of Software<a>, <a href="https://www.tiangong.edu.cn/main.htm" target="_blank">Tianjin Polytechnic University</a>.
-
-## Selected Awards
-
-- Comprehensive Excellence Award of Tsinghua, 2023, 2024
-- Excellent Thesis Award for Master of Engineering Major in Tianjin (Top 5%), 2019
-- Oracle Database 10g Administrator Certified Master (OCM), 2015
-- Oracle Database 10g Administrator Certified Professional (OCP), 2014
-- Oracle Database SQL Certified Expert, 2014
-
-
-## Academic Services
-
-Conference Reviewer
-- International Conference on Machine Learning (ICML), 2025
-- Neural Information Processing Systems (NeurIPS), 2024
-- International Conference on Learning Representations (ICLR), 2023, 2024, 2025
-- Knowledge Discovery and Data Mining (KDD), 2023
-
-
-<!-- ## Visitor Map
-
-<script type="text/javascript" src="//rf.revolvermaps.com/0/0/6.js?i=54e0ojatafc&amp;m=7&amp;c=e63100&amp;cr1=ffffff&amp;f=arial&amp;l=0&amp;bv=90&amp;lx=-420&amp;ly=420&amp;hi=20&amp;he=7&amp;hc=a8ddff&amp;rs=80" async="async"></script> -->
+<section id="service" class="background" aria-labelledby="service-title">
+  <h2 id="service-title"><svg aria-hidden="true"><use href="#service-icon"/></svg>Academic Service</h2>
+  <h3>Conference Reviewer</h3>
+  <ul class="records">
+    <li><span>2025</span>International Conference on Machine Learning (ICML)</li>
+    <li><span>2024</span>Neural Information Processing Systems (NeurIPS)</li>
+    <li><span>2023 – 2025</span>International Conference on Learning Representations (ICLR)</li>
+    <li><span>2023</span>Knowledge Discovery and Data Mining (KDD)</li>
+  </ul>
+</section>
+</div>

@@ -1,0 +1,118 @@
+- heading: Journal Articles
+  papers:
+    - title: "Deep Time Series Models: A Comprehensive Survey and Benchmark"
+      authors: "Yuxuan Wang*, Haixu Wu*, Jiaxiang Dong*, Yong Liu, Mingsheng Long#, Jianmin Wang"
+      image: Survey
+      venue: "TPAMI"
+      year: 2026
+      venue_url: "https://doi.org/10.1109/TPAMI.2026.3690845"
+      detail: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+      links:
+        PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11509648"
+        arXiv: "https://arxiv.org/abs/2407.13278"
+        Code: "https://github.com/thuml/Time-Series-Library"
+    - title: "Metadata-Informed Transformers for Informative Time Series Forecasting"
+      authors: "Jiaxiang Dong*, Haixu Wu*#, Yuxuan Wang*, Li Zhang, Jianmin Wang, Mingsheng Long#"
+      image: MetaTST
+      venue: "SCIENTIA SINICA Informationis"
+      short_venue: "SSI"
+      year: 2025
+      venue_url: "https://www.sciengine.com/"
+      detail: "In Chinese"
+      links:
+        PDF: "https://www.sciengine.com/SSI/doi/10.1360/SSI-2024-0397"
+        arXiv: "https://arxiv.org/abs/2410.03806"
+    - title: "Mechanical Equipment Fault Diagnosis Driven by Knowledge"
+      authors: "Jiaxiang Dong, Jiyu Zhai, Xin Ma, Leixian Shen, Li Zhang#"
+      image: computerscience
+      venue: "Computer Science"
+      year: 2023
+      venue_url: "https://www.jsjkx.com/CN/1002-137X/home.shtml"
+      detail: "In Chinese"
+      links:
+        PDF: "https://kns.cnki.net/kcms2/article/abstract?v=dKAmn0h-MOtS9jaAHf_qjMk6rwQ-1S6ERI6_BdJFtdA49-ZhAM40rQAPmfecxKbVwgMRcgjpsM80oqMz1NIupi7GwWYRN4QWevAn0XZJanmjiohG2WBfqM5vrRc0KblEIuf3fuo1icMFZj6Jn4Nbrg==&uniplatform=NZKPT&language=CHS"
+    - title: "Visual Data Analysis with Task-Based Recommendations"
+      authors: "Leixian Shen#, Enya Shen, Zhiwei Tai, Yihao Xu, Jiaxiang Dong, Jianmin Wang"
+      image: DSE
+      venue: "DSE"
+      year: 2022
+      venue_url: "https://link.springer.com/journal/41019"
+      detail: "Data Science and Engineering"
+      links:
+        PDF: "https://link.springer.com/epdf/10.1007/s41019-022-00195-3?sharing_token=p_hj6bYHTQV5IKBU4kER6fe4RwlQNchNByi7wbcMAY6k3p7zOaeOW7fnvRBct8aGNQbjS4CLa-IpcjrbwoSA608ADxx_2-ENa3oZc_rLc8k8k_sTqHanEn9yYtG33dbjHhzI7_EZw_mgt7M0N0meIaFTkUhaZ2CD2wHpvpdtPPg="
+        arXiv: "https://arxiv.org/abs/2205.03183"
+        Code: "https://github.com/ShenLeixian/TaskVis"
+
+- heading: Conference Proceedings
+  papers:
+    - title: "Diffusion Tuning: Transferring Diffusion Models via Chain of Forgetting"
+      authors: "Jincheng Zhong*, Xingzhuo Guo*, Jiaxiang Dong, Mingsheng Long#"
+      image: Diff-Tuning
+      venue: "NeurIPS"
+      year: 2024
+      venue_url: "https://neurips.cc/Conferences/2024"
+      detail: "Neural Information Processing Systems"
+      links:
+        PDF: "https://ise.thss.tsinghua.edu.cn/~mlong/doc/Diffusion-Tuning-nips24.pdf"
+        arXiv: "https://arxiv.org/abs/2406.00773"
+        Code: "https://github.com/thuml/Diffusion-Tuning"
+    - title: "TimeXer: Empowering Transformers for Time Series Forecasting with Exogenous Variables"
+      authors: "Yuxuan Wang*, Haixu Wu*, Jiaxiang Dong, Yong Liu, Yunzhong Qiu, Haoran Zhang, Jianmin Wang, Mingsheng Long#"
+      image: TimeXer
+      venue: "NeurIPS"
+      year: 2024
+      venue_url: "https://neurips.cc/Conferences/2024"
+      detail: "Neural Information Processing Systems"
+      links:
+        PDF: "https://arxiv.org/pdf/2402.19072"
+        arXiv: "https://arxiv.org/abs/2402.19072"
+        Code: "https://github.com/thuml/TimeXer"
+        Slides: "/PDF/TimeXer.pdf"
+        Poster: "/Poster/TimeXer.pdf"
+    - title: "TimeSiam: A Pre-Training Framework for Siamese Time-Series Modeling"
+      authors: "Jiaxiang Dong*, Haixu Wu*, Yuxuan Wang, Yunzhong Qiu, Li Zhang, Jianmin Wang, Mingsheng Long#"
+      image: TimeSiam
+      venue: "ICML"
+      year: 2024
+      venue_url: "https://icml.cc/Conferences/2024"
+      detail: "International Conference on Machine Learning"
+      links:
+        PDF: "https://proceedings.mlr.press/v235/dong24e.html"
+        arXiv: "https://arxiv.org/abs/2402.02475"
+        Code: "https://github.com/thuml/TimeSiam"
+        Slides: "https://icml.cc/media/icml-2024/Slides/32734.pdf"
+        Poster: "https://icml.cc/media/PosterPDFs/ICML%202024/32734.png?t=1719588397.375251"
+    - title: "SimMTM: A Simple Pre-Training Framework for Masked Time-Series Modeling"
+      authors: "Jiaxiang Dong*, Haixu Wu*, Haoran Zhang, Li Zhang, Jianmin Wang, Mingsheng Long#"
+      image: SimMTM
+      venue: "NeurIPS"
+      year: 2023
+      venue_url: "https://nips.cc/Conferences/2023"
+      detail: "Neural Information Processing Systems"
+      distinction: Spotlight
+      links:
+        PDF: "https://proceedings.neurips.cc/paper_files/paper/2023/file/5f9bfdfe3685e4ccdbc0e7fb29cccf2a-Paper-Conference.pdf"
+        arXiv: "https://arxiv.org/abs/2302.00861"
+        Code: "https://github.com/thuml/SimMTM"
+        Slides: "https://neurips.cc/media/neurips-2023/Slides/70829_FSDag1N.pdf"
+        Poster: "https://neurips.cc/media/PosterPDFs/NeurIPS%202023/70829.png?t=1697798641.4338367"
+    - title: "Multibox Sample Selection for Active Object Detection"
+      authors: "Jiaxiang Dong, Li Zhang#"
+      image: Multibox
+      venue: "ICME"
+      year: 2023
+      venue_url: "https://www.2023.ieeeicme.org/"
+      detail: "International Conference on Multimedia and Expo"
+      distinction: Oral
+      links:
+        PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10219990"
+        Slides: "/PDF/ICME2023.pdf"
+    - title: "PITR: An Efficient Single-Failure Recovery Scheme for PIT-Coded Cloud Storage Systems"
+      authors: "Peng Li, Jiaxiang Dong, Xueda Liu, Gang Wang#, Zhongwei Li, Xiaoguang Liu#"
+      image: PITR
+      venue: "SRDS"
+      year: 2017
+      venue_url: "https://ieeexplore.ieee.org/xpl/conhome/8067712/proceeding"
+      detail: "Symposium on Reliable Distributed Systems"
+      links:
+        PDF: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8069092"

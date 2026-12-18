@@ -1,4 +1,4 @@
-url: "jiaxiangdong.xyz "
+url: "https://dongjiaxiang.github.io"
 # baseurl: /dongjiaxiang.github.io
 # Basic Information 
 title: Jiaxiang Dong
@@ -26,9 +26,9 @@ address_link: https://www.google.com/maps/place/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%A
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Jiaxiang Dong, time series, deep learning, self-supervised learning, forecasting
+description: "Jiaxiang Dong’s research on deep learning for time series, self-supervised pre-training and forecasting. Publications, code and academic background."
+
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -40,7 +40,7 @@ github_link: https://github.com/dongjiaxiang
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 
-avatar: ./assets/img/djx.jpg
+avatar: assets/img/web/djx.webp
 # logo: ./assets/img/logo.png
 favicon: ./assets/img/favicon.jpg
 favicon_dark: ./assets/img/favicon-dark.jpg
@@ -53,12 +53,9 @@ enable_footnote: false
 # Please remove this if you don't use Google Analytics
 google_analytics: UA-111540567-4
 
-# Use this project as a remote theme for GitHub Pages
-# See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll
-remote_theme: yaoyao-liu/minimal-light
-
 # The following files will be removed from the generated website.
 exclude:
+  - assets/files/cpc/presentation.qmd
   - Gemfile
   - Gemfile.lock
   - README.md
