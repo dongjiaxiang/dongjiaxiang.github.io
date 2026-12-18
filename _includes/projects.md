@@ -25,7 +25,7 @@
     {% for paper in group.papers %}
     {% assign title = paper.title %}
     {% if page.lang == "zh" and paper.title_zh %}{% assign title = paper.title_zh %}{% endif %}
-    <article data-year="{{ paper.year }}"{% if paper.title_zh %} data-alt="{{ paper.title | escape }} {{ paper.title_zh | escape }} {{ paper.venue_zh | escape }}"{% endif %}>
+    <article data-year="{{ paper.year }}"{% if paper.title_zh %} data-alt="{{ paper.title | escape }} {{ paper.title_zh | escape }} {{ paper.venue | escape }} {{ paper.venue_zh | escape }}"{% endif %}>
       <div class="preview">
         <a class="figure" href="/assets/img/{{ paper.image }}.png" target="_blank" rel="noopener" aria-label="{{ ui.figure }} {{ title | escape }}">
           <img src="/assets/img/web/{{ paper.image }}.webp" alt="" loading="lazy">

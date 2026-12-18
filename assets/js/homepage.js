@@ -57,8 +57,8 @@ const sections = [...nav.querySelectorAll('a')].map(link => ({
 function highlightSection() {
   const bottom = window.scrollY + innerHeight >= root.scrollHeight - 2;
   // On tall screens, multiple anchors can reach the same scroll limit.
-  const target = sections.find(entry => entry.link.hash === location.hash &&
-    entry.section.getBoundingClientRect().top >= 60);
+  const target = bottom && sections.find(entry => entry.link.hash === location.hash &&
+    entry.section.getBoundingClientRect().top >= parseFloat(getComputedStyle(root).scrollPaddingTop) - 1);
   const active = bottom ? target || sections[sections.length - 1] :
     sections.filter(({ section }) => section.getBoundingClientRect().top < 110).pop();
   language.hash = active && active.link.hash !== '#about' ? active.link.hash : '';

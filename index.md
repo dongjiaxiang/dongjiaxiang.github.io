@@ -5,9 +5,8 @@ lang: en
 
 <section class="bio" aria-labelledby="bio-title">
   <h2 id="bio-title"><svg aria-hidden="true"><use href="#person"/></svg>About Me</h2>
-  <p>I am currently at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where I develop <strong>world models that serve as physical world simulators</strong>. I study how these models can use visual observations and a given robot action to predict when objects come into contact and how they move or deform.</p>
-  <p>Previously, I was a member of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, where I researched <strong>pretraining algorithms for large language models</strong>.</p>
-  <p>I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/">Tsinghua University</a> in 2025. My doctoral research, supervised by Professors <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>, focused on <strong>time series pretraining methods</strong>.</p>
+  <p>I am currently at <a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a>, where I develop <strong>world models that serve as physical world simulators</strong>. Previously, I researched <strong>pretraining algorithms for large language models</strong> as a member of Baidu’s <a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>.</p>
+  <p>I earned my Ph.D. in Software Engineering from <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a> in 2025. My doctoral research, supervised by Professors <a href="https://www.thss.tsinghua.edu.cn/faculty/zhangli.htm">Li Zhang</a> and <a href="https://www.thss.tsinghua.edu.cn/faculty/longmingsheng.htm">Mingsheng Long</a>, focused on <strong>time series pretraining methods</strong>.</p>
 </section>
 
 {% include projects.md %}
@@ -17,11 +16,11 @@ lang: en
   <ol class="timeline">
     <li><span>Current</span><div><strong>{{ site.research_focus }}</strong><br><a href="{{ site.tensorworld_url }}" target="_blank" rel="noopener noreferrer">TensorWorld</a></div></li>
     <li><span>After my Ph.D.</span><div><strong>Pretraining Algorithms for Large Language Models</strong><br><a href="https://ernie.baidu.com/">ERNIE Pre-training Team</a>, Baidu</div></li>
-    <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en">Tsinghua University</a><br>Doctoral research on sequence modeling and pretraining methods</div></li>
+    <li><span>2020 – 2025</span><div><strong>Ph.D. in Software Engineering</strong><br><a href="https://www.thss.tsinghua.edu.cn/en/">School of Software</a>, <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a><br>Doctoral research on sequence modeling and pretraining methods</div></li>
     <li><span>2019 – 2020</span><div><strong>Research Assistant</strong><br><a href="https://nercbds.tsinghua.edu.cn/index.html">National Engineering Research Center for Big Data Software</a></div></li>
-    <li><span>2018 – 2019</span><div><strong>Search Reliability Engineer</strong><br><a href="https://en.wikipedia.org/wiki/Baidu">Baidu Online Network Technology (Beijing) Co., Ltd.</a></div></li>
-    <li><span>2016 – 2018</span><div><strong>M.S. in Computer Science and Technology</strong><br><a href="https://cc.nankai.edu.cn/">College of Computer Science</a>, <a href="https://www.nankai.edu.cn">Nankai University</a></div></li>
-    <li><span>2012 – 2016</span><div><strong>B.S. in Software Engineering</strong><br><a href="https://ss.tiangong.edu.cn">School of Software</a>, <a href="https://www.tiangong.edu.cn/main.htm">Tianjin Polytechnic University</a></div></li>
+    <li><span>2018 – 2019</span><div><strong>Search Reliability Engineer</strong><br><a href="https://home.baidu.com/home/index">Baidu Online Network Technology (Beijing) Co., Ltd.</a></div></li>
+    <li><span>2016 – 2018</span><div><strong>M.S. in Computer Science and Technology</strong><br><a href="https://cc.nankai.edu.cn/">College of Computer Science</a>, <a href="https://en.nankai.edu.cn/">Nankai University</a></div></li>
+    <li><span>2012 – 2016</span><div><strong>B.S. in Software Engineering</strong><br><a href="https://ss.tiangong.edu.cn">School of Software</a>, <a href="https://en.tiangong.edu.cn/">Tianjin Polytechnic University</a></div></li>
   </ol>
 </section>
 

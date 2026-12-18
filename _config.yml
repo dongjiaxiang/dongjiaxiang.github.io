@@ -31,12 +31,12 @@ address_link: https://www.google.com/maps/place/%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%A
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
 keywords: Jiaxiang Dong, TensorWorld, world models, physical simulation, robotics, sequence modeling, pretraining
-description: "Jiaxiang Dong develops world models for physical simulation at TensorWorld. His research explores how objects move and deform in response to robot actions. His doctoral research focused on time series pretraining methods."
+description: "Jiaxiang Dong develops world models for physical simulation at TensorWorld. He previously researched pretraining algorithms for large language models at Baidu. His doctoral research focused on time series pretraining methods."
 
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/citations?hl=zh-CN&user=BBOnsmkAAAAJ
+google_scholar: https://scholar.google.com/citations?user=BBOnsmkAAAAJ
 # cv_link: assets/files/HanchaoZhangCV.pdf
 github_link: https://github.com/dongjiaxiang
 #linkedin: https://www.linkedin.com/in/hanchao-ted-zhang-670105b7/?locale=en_US
