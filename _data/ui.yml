@@ -1,5 +1,6 @@
 en:
   locale: en
+  title: World Models, Physical Simulation, and Sequence Modeling
   alternate: /zh/
   switch_to: 中文
   switch_lang: zh-CN
@@ -31,9 +32,9 @@ zh:
   switch_lang: en
   name: 董家祥
   location: 中国，北京
-  title: 端到端物理世界模拟器与序列建模
-  description: 董家祥现就职于物原科技（TensorWorld），研究端到端物理世界模拟器，关注世界模型如何预测机器人动作带来的物理变化。博士毕业于清华大学软件学院，研究方向为序列建模与预训练方法。
-  keywords: 董家祥, 物原科技, TensorWorld, 端到端物理世界模拟器, 世界模型, 机器人, 序列建模, 预训练
+  title: 世界模型、物理模拟与序列建模
+  description: 董家祥现就职于物原科技（TensorWorld），研究用于物理模拟的世界模型，关注机器人操作过程中物体的运动与形变。博士毕业于清华大学软件学院，博士期间研究序列建模与预训练方法。
+  keywords: 董家祥, 物原科技, TensorWorld, 世界模型, 物理模拟, 机器人, 序列建模, 预训练
   skip: 跳至正文
   navigation: 主导航
   about: 关于我

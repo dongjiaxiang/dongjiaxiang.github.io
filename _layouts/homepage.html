@@ -1,7 +1,6 @@
 {% assign ui = site.data.ui[page.lang] %}
 {% assign display_name = ui.name | default: site.title %}
-{% capture subject %}{{ site.research_focus }} and Sequence Modeling{% endcapture %}
-{% capture full_title %}{{ display_name }} | {{ ui.title | default: subject }}{% endcapture %}
+{% capture full_title %}{{ display_name }} | {{ ui.title }}{% endcapture %}
 <!doctype html>
 <html lang="{{ ui.locale }}" data-theme="dark">
 <head>
