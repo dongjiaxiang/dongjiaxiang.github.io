@@ -3,8 +3,6 @@ url: "https://dongjiaxiang.github.io"
 # Basic Information 
 title: Jiaxiang Dong
 research_focus: World Models as Physical World Simulators
-page_view_baseline: 600
-visitor_baseline: 500
 tensorworld_url: https://tensorworld.com/
 # subtitle:
 # position: Ph.D.
@@ -52,10 +50,6 @@ favicon_dark: ./assets/img/favicon-dark.jpg
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: false
-
-# Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
 
 # The following files will be removed from the generated website.
 exclude:
