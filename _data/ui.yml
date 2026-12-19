@@ -22,7 +22,7 @@ en:
     pause: Pause animations
     topics:
       - Time Series Forecasting
-      - Pre-training
+      - Time Series Pre-training
       - LLM Pre-training
       - Embodied Intelligence
       - Physical World Simulation
@@ -65,7 +65,7 @@ zh:
     pause: 暂停动图
     topics:
       - 时间序列预测
-      - 预训练
+      - 时间序列预训练
       - 大语言模型预训练
       - 具身智能
       - 物理世界仿真
