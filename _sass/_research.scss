@@ -1,0 +1,77 @@
+.research {
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  user-select: none;
+}
+.research-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  touch-action: pan-y pinch-zoom;
+  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  svg {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    width: 25px;
+    height: 25px;
+    padding: 5px;
+    background: var(--paper);
+    color: var(--muted);
+    opacity: 0;
+  }
+  &:hover svg, &:focus-visible svg, &.paused svg { opacity: 1; }
+  .play, &.paused .pause { display: none; }
+  &.paused .play { display: block; }
+}
+.research-controls {
+  display: grid;
+  grid-template-columns: 28px 1fr 28px;
+  align-items: center;
+  margin-top: 3px;
+  color: var(--muted);
+  button { display: grid; place-items: center; height: 32px; }
+  svg { width: 14px; height: 14px; }
+}
+#research-caption {
+  font-size: 13px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+:lang(zh) #research-caption { font-size: 14px; letter-spacing: .04em; }
+@media (hover: hover) and (pointer: fine) {
+  .research-controls button { opacity: 0; }
+  .research:hover button, .research:focus-within button { opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .research-controls button, .research-stage svg { transition: opacity .18s ease; }
+}
+@media (min-width: 901px) and (max-width: 1080px) {
+  .research-controls { grid-template-columns: 24px 1fr 24px; }
+  html:lang(en) #research-caption { font-size: 12.5px; }
+}
+@media (max-width: 900px) {
+  .research {
+    width: min(100%, 244px);
+    margin: 10px auto -12px;
+    padding: 0;
+    border: none;
+  }
+  .research-controls button { height: 36px; }
+}
+// Leave room for the controls on shorter laptop displays.
+@media (min-width: 901px) and (max-height: 880px) {
+  #about { max-height: clamp(138px, calc(100vh - 642px), 242px); }
+}
+@media (min-width: 901px) and (max-height: 780px) {
+  .portrait { width: 164px; height: 164px; }
+  .profile h1 { margin-top: 15px; }
+  .contacts { margin-top: 17px; padding-top: 11px; }
+  .research { margin-top: 10px; padding-top: 8px; }
+}

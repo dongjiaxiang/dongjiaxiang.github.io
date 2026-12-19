@@ -7,6 +7,6 @@
   <div class="contacts">
     <a href="mailto:{{ site.email }}"><svg aria-hidden="true"><use href="#mail"/></svg>{{ site.email }}</a>
     <a href="{{ site.google_scholar | escape }}&amp;hl={{ ui.locale }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#scholar"/></svg>{{ ui.scholar }}<svg aria-hidden="true"><use href="#outward"/></svg></a>
-    <a href="{{ site.github_link }}" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<svg aria-hidden="true"><use href="#outward"/></svg></a>
   </div>
+  {% include research.html %}
 </aside>

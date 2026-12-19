@@ -1,0 +1,24 @@
+<div class="research" role="group" aria-label="{{ ui.research.title }}" hidden>
+  <button type="button" class="research-stage" aria-describedby="research-caption"
+          data-play="{{ ui.research.play }}" data-pause="{{ ui.research.pause }}">
+    <canvas width="512" height="288" aria-hidden="true"></canvas>
+    <canvas width="512" height="288" aria-hidden="true" hidden></canvas>
+    <svg aria-hidden="true" viewBox="0 0 16 16">
+      <path class="pause" d="M5 3v10M11 3v10"/>
+      <path class="play" d="M4 2.5 13 8l-9 5.5Z"/>
+    </svg>
+  </button>
+  <div class="research-controls">
+    <button type="button" aria-label="{{ ui.research.previous }}" data-shift="-1">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m10 3-5 5 5 5"/></svg>
+    </button>
+    <div id="research-caption">
+      {% for topic in ui.research.topics %}
+      <span{% unless forloop.first %} hidden{% endunless %}>{{ topic }}</span>
+      {% endfor %}
+    </div>
+    <button type="button" aria-label="{{ ui.research.next }}" data-shift="1">
+      <svg aria-hidden="true" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg>
+    </button>
+  </div>
+</div>
