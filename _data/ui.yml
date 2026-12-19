@@ -15,7 +15,7 @@ en:
   theme_hint: Toggle theme until the next 06:00 or 18:00 Beijing time
   top: Back to top
   research:
-    title: Research directions
+    title: Research Interests
     previous: Previous topic
     next: Next topic
     play: Play animations
@@ -58,7 +58,7 @@ zh:
   theme_hint: 手动切换主题，至北京时间早上 6 点或晚上 6 点恢复自动切换
   top: 返回顶部
   research:
-    title: 研究方向
+    title: 研究兴趣
     previous: 上一个研究方向
     next: 下一个研究方向
     play: 播放动图
@@ -68,7 +68,7 @@ zh:
       - 时间序列预训练
       - 大语言模型预训练
       - 具身智能
-      - 物理世界仿真
+      - 物理世界模拟
   scholar: Google Scholar
   search: 搜索论文
   search_hint: 搜索论文标题、作者、会议或期刊

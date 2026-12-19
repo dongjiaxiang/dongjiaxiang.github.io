@@ -1,4 +1,12 @@
-<div class="research" role="group" aria-label="{{ ui.research.title }}" hidden>
+<div class="research" role="group" aria-labelledby="interests" hidden>
+  <div class="research-heading" id="interests">
+    <svg aria-hidden="true" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="12" rx="11" ry="4.6" transform="rotate(45 12 12)"/>
+      <ellipse cx="12" cy="12" rx="11" ry="4.6" transform="rotate(-45 12 12)"/>
+      <circle cx="12" cy="12" r="1.6" stroke="none" fill="currentColor"/>
+    </svg>
+    {{ ui.research.title }}
+  </div>
   <button type="button" class="research-stage" aria-describedby="research-caption"
           data-play="{{ ui.research.play }}" data-pause="{{ ui.research.pause }}">
     <canvas width="512" height="288" aria-hidden="true"></canvas>
